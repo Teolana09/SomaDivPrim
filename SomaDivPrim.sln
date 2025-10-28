@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SomaDivPrim", "SomaDivPrim.csproj", "{B0A83573-5307-4540-B7E8-D01D91E58D94}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0A83573-5307-4540-B7E8-D01D91E58D94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0A83573-5307-4540-B7E8-D01D91E58D94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0A83573-5307-4540-B7E8-D01D91E58D94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0A83573-5307-4540-B7E8-D01D91E58D94}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54B031EC-DA84-49EE-8C33-4A6ADC4C4DAC}
+	EndGlobalSection
+EndGlobal
